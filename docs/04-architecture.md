@@ -38,6 +38,7 @@ claire-website/
       opengraph-image.png        pratinjau link 1200×630 (npm run og) + .alt.txt
       twitter-image.png          sama + .alt.txt
       robots.ts                  robots.txt (force-static)
+      app/page.tsx               /app: link tetap untuk QR, meneruskan ke site.appStoreUrl, atau site.testflightUrl selama appStoreUrl null (meta refresh, noindex, tidak di sitemap)
       sitemap.ts                 sitemap.xml (kosong sampai site.url diisi)
       privacy/page.tsx           /privacy: Privacy Policy (header/footer dengan linkBase "/")
       support/page.tsx           /support: email tim, catatan darurat, FAQ, kartu kontak

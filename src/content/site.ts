@@ -23,6 +23,21 @@ export const site = {
   // Set to null to send "Join the beta" to the #beta section instead.
   testflightUrl: "https://testflight.apple.com/join/utWcPjDc" as string | null,
 
+  // App Store link of Claire. Fill it in once Apple approves the app (copy it from App Store Connect → App Information
+  // → "View on App Store"); from then on /app sends everyone to the App Store instead of TestFlight.
+  appStoreUrl: null as string | null,
+
+  // /app: the fixed link printed in QR codes (https://claire-peach.vercel.app/app). It forwards to appStoreUrl, or
+  // to testflightUrl while appStoreUrl is null, so the same QR keeps working after the App Store release.
+  appLink: {
+    path: "/app",
+    metaTitle: "Get Claire",
+    metaDescription: "Opening Claire on the App Store or TestFlight.",
+    title: "Opening Claire…",
+    text: "If nothing happens, tap the button below.",
+    label: "Open Claire",
+  },
+
   // Alt text of the link preview image. Same words as src/app/opengraph-image.alt.txt (Next reads that file for the
   // home page; pages with their own openGraph metadata pass this, see src/app/privacy/page.tsx).
   ogImageAlt: "Claire, live beyond diabetes: a cheerful little logbook for type 1 diabetes.",
